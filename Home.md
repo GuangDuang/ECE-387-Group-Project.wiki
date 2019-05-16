@@ -1,1 +1,14 @@
 # Welcome to the ECE-387 Group Project wiki!
+## General Description:
+The Goal of Group Project is creating a smart locker which consist with following functions:
+* Identify Authority
+* Remote Lock & Unlock
+* Touch Screen Input Lock & Unlock
+* Touch Screen Guide
+* Security System
+
+## Group Member:
+* Weiguang Zhao
+* Geng Zhang
+* Hao Wang
+* Xin He
