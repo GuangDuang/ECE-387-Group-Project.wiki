@@ -1,4 +1,8 @@
 # Welcome to the ECE-387 Group Project wiki!
+
+##Philosophy Of Design
+
+
 ## General Description:
 The Goal of Group Project is creating a smart locker which consist with following functions:
 * Identify Authority
