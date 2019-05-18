@@ -9,6 +9,6 @@
 ![lockedGoBack](https://github.com/GuangDuang/ECE-387-Group-Project/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190518011225.jpg)
 ###  After click the text on website, this page with Locked statement will display and wait for submitting Pin to unlock this locker:  
 ![unlock](https://github.com/GuangDuang/ECE-387-Group-Project/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190518011211.jpg)
-###  You need to enter an four digital Pin You set up before in 
+###  You need to enter an four digital Pin You set up before in website or [Touch Screen](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/TFT-touch-screen).You also can use the same Pin you setup in website and unlock by using [Touch Screen](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/TFT-touch-screen).
 # How to Setup
 The remote control system is base on NodeMcu which is WiFi Module with ESP8266 Structure. You can find a lot libraries and tutorial video on internet. What I use to set  
