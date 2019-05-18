@@ -11,7 +11,7 @@
 * SD card/SD card reader $12
 * photoresistor/resistor/buzzer/jump wires  $10
 
-**TOTAL COST: 151**
+**TOTAL COST: $151**
 
 **Total time spent on this project: 100 hours (about 12.5 hours per week)from March 18 to May 9**
 
