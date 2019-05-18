@@ -1,6 +1,6 @@
 # Welcome to the ECE-387 Group Project wiki!
 
-##Philosophy Of Design
+## Philosophy Of Design
 
 
 ## General Description:
