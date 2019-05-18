@@ -1,2 +1,2 @@
 * Whem you come yo our locker [Touch Screen](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/4.-TFT-touch-screen) will guide how to use this locker.
-* First, you need to use a Barcode Scanner to scan your QR code that generate by Mobile APP for identify. 
+* First, you need to use a [Barcode](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/2.-Barcode--Scanner) Scanner to scan your QR code that generate by [Mobile APPe](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/2.-Barcode--Scanner)for identify. 
