@@ -1,4 +1,6 @@
 * Whem you come yo our locker [Touch Screen](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/4.-TFT-touch-screen) will guide how to use this locker.
 * First, you need to use a [Barcode](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/2.-Barcode--Scanner) Scanner to scan your QR code that generate by [Mobile APP](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/2.-Barcode--Scanner)for identify. 
 * Then, you can use [Touch Screen](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/4.-TFT-touch-screen) or use APP jump to [website](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/3.-Remote-Control) to setup Pin to lock your locker.
-* After locker is locked, the [Security System](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/5.-Security-System) will be enable. It will take a picture and sound alarm when locker is forced open
+* After locker is locked, the [Security System](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/5.-Security-System) will be enable. It will take a picture and sound alarm when locker is forced open.
+* Lastly, you can use [Touch Screen](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/4.-TFT-touch-screen) or use APP jump to [website](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/3.-Remote-Control) to enter Pin to unlock your locker.
+* After you take out all personal belonging and close door, locker will automate lock and wait for next person with valid ID. 
