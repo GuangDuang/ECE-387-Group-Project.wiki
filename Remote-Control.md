@@ -1,7 +1,7 @@
 # How it Works
-* After we identify our ID, we can use app to jump to website to do remote control(For identify ID See [Barcode](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/Barcode--Scanner) Page). 
+### * After we identify our ID, we can use app to jump to website to do remote control(For identify ID See [Barcode](https://github.com/GuangDuang/ECE-387-Group-Project/wiki/Barcode--Scanner) Page). 
 
-* If this locker is empty and you have identified our ID, this page with empty statement will display and wait for submitting Pin to lock this locker. 
+### * If this locker is empty and you have identified our ID, this page with empty statement will display and wait for submitting Pin to lock this locker. 
 ![Empty](https://github.com/GuangDuang/ECE-387-Group-Project/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190518011203.jpg)
 You need to enter an four digital Pin (Number 0-9) to lock this lock. If you enter a Pin longer our shorter than 4 digital or input a invalid value the Error page will display:
 ![Error](https://github.com/GuangDuang/ECE-387-Group-Project/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190518011214.jpg)
