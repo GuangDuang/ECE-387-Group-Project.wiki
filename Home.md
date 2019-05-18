@@ -6,6 +6,8 @@ The Goal of Group Project is creating a smart locker which consist with followin
 * Touch Screen Input Lock & Unlock
 * Touch Screen Guide
 * Security System
+## Introduce & Demo Vedio
+https://youtu.be/gYXlXxcM2jw
 
 ## Group Member:
 * Weiguang Zhao
