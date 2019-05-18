@@ -10,7 +10,7 @@ https://www.spinelelectronics.com/0.3mp_serial_camera/SC03MPD
 https://www.arduino.cc/en/Reference/SD
 https://www.arduino.cc/en/Reference/SoftwareSerial
 
-##Notes
+## Notes
 Through Arduino, the picture saving process takes a long time. It takes about 10 to 20 seconds for a image to be stored. A better processor could improve the situation. 
 
 
